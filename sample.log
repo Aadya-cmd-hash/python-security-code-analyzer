@@ -1,0 +1,6 @@
+Nov 25 10:12:01 server sshd: Failed password for admin from 192.168.1.50
+Nov 25 10:12:03 server sshd: Failed password for admin from 192.168.1.50
+Nov 25 10:12:05 server sshd: Failed password for root from 192.168.1.50
+Nov 25 10:12:07 server sshd: Failed password for root from 192.168.1.50
+Nov 25 10:15:10 server sshd: Accepted password for deploy from 10.0.0.12
+Nov 25 10:18:22 server sshd: Failed password for ubuntu from 203.0.113.88
